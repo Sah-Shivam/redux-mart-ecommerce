@@ -5,7 +5,7 @@ ReduxMart is a modern, responsive E-Commerce web application built with React, R
 ## 🚀 Live Demo
 
 ```txt
-https://your-vercel-app-url.vercel.app
+https://redux-mart-ecommerce.vercel.app
 ```
 
 ## 📂 GitHub Repository
