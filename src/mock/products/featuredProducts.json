@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "title": "Signature Leather Jacket",
+    "description": "Crafted from premium full-grain sheepskin leather, this classic motorcycle jacket is built to last. Featuring heavy-duty zippers and a tailored fit.",
+    "category": "apparel",
+    "price": 249.99,
+    "discountPercentage": 12.5,
+    "rating": 4.8,
+    "stock": 15,
+    "brand": "Aether Leather",
+    "thumbnail": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3",
+    "images": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=800&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Vanguard Wireless Headphones",
+    "description": "Industry-leading active noise canceling wireless headphones. Enjoy 40 hours of playtime and exceptional acoustic clarity.",
+    "category": "electronics",
+    "price": 299.99,
+    "discountPercentage": 15.0,
+    "rating": 4.9,
+    "stock": 22,
+    "brand": "Vanguard Sound",
+    "thumbnail": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3",
+    "images": [
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Leather Travel Duffel Bag",
+    "description": "Spacious weekend duffel bag made of water-resistant canvas and pull-up vintage leather accents. Fits overhead airline compartments.",
+    "category": "accessories",
+    "price": 149.00,
+    "discountPercentage": 10.0,
+    "rating": 4.7,
+    "stock": 12,
+    "brand": "Nomad Craft",
+    "thumbnail": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3",
+    "images": [
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800&auto=format&fit=crop&q=80"
+    ]
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "type": "order_delivered",
+    "title": "Order Delivered! 🎉",
+    "message": "Your order VV-589201 has been delivered to your address. Enjoy your purchase!",
+    "date": "2026-05-10T12:00:00Z",
+    "read": true
+  },
+  {
+    "id": 2,
+    "type": "wishlist_discount",
+    "title": "Price Drop on Wishlist Item 📉",
+    "message": "The 'Vanguard Wireless Headphones' you saved is now 15% off! Buy it before stock runs out.",
+    "date": "2026-05-15T09:00:00Z",
+    "read": false
+  },
+  {
+    "id": 3,
+    "type": "new_product",
+    "title": "New iPhone 15 Pro Max in Stock 📱",
+    "message": "Apple's latest flagship is now available for purchase in our catalog. Check it out now!",
+    "date": "2026-05-25T08:00:00Z",
+    "read": true
+  },
+  {
+    "id": 4,
+    "type": "profile_updated",
+    "title": "Security Check: Profile Updated",
+    "message": "Your primary shipping address has been updated successfully.",
+    "date": "2026-05-28T14:20:00Z",
+    "read": true
+  },
+  {
+    "id": 5,
+    "type": "order_shipped",
+    "title": "Order Shipped 📦",
+    "message": "Your order VV-890213 with Signature Leather Jacket is on its way. Track shipping status under My Orders.",
+    "date": "2026-06-03T11:00:00Z",
+    "read": false
+  },
+  {
+    "id": 6,
+    "type": "welcome",
+    "title": "Welcome to ReduxMart! ✨",
+    "message": "Thank you for creating an account. Get ready to explore premium lifestyle and electronics.",
+    "date": "2026-06-05T09:00:00Z",
+    "read": true
+  },
+  {
+    "id": 7,
+    "type": "order_processing",
+    "title": "Order Processing ⚙️",
+    "message": "Payment for order VV-738910 (iPhone 15 Pro Max) has been confirmed. Processing shipment.",
+    "date": "2026-06-03T16:15:00Z",
+    "read": false
+  },
+  {
+    "id": 8,
+    "type": "system_alert",
+    "title": "Double Points Active! 🌟",
+    "message": "Earn double loyalty points on all purchases in the next 48 hours.",
+    "date": "2026-06-05T10:00:00Z",
+    "read": false
+  },
+  {
+    "id": 9,
+    "type": "wishlist_stock",
+    "title": "Wishlist Item Low in Stock ⚠️",
+    "message": "Only 12 units of your saved 'Leather Travel Duffel Bag' remain. Order soon to secure it.",
+    "date": "2026-06-05T14:00:00Z",
+    "read": false
+  },
+  {
+    "id": 10,
+    "type": "order_cancelled",
+    "title": "Order Cancelled 🛑",
+    "message": "Your order VV-489201 has been cancelled successfully as requested. Refund processed to original method.",
+    "date": "2026-06-04T14:35:00Z",
+    "read": true
+  }
+]

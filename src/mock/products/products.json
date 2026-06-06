@@ -1,0 +1,238 @@
+[
+  {
+    "id": 1,
+    "title": "Signature Leather Jacket",
+    "description": "Crafted from premium full-grain sheepskin leather, this classic motorcycle jacket is built to last. Featuring heavy-duty zippers and a tailored fit.",
+    "category": "apparel",
+    "price": 249.99,
+    "discountPercentage": 12.5,
+    "rating": 4.8,
+    "stock": 15,
+    "brand": "Aether Leather",
+    "thumbnail": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3",
+    "images": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1521223890158-f9f7c3d5d504?w=800&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Minimalist Quartz Watch",
+    "description": "Elegant timekeeper featuring an ultra-slim steel casing, sapphire glass face, and a comfortable genuine Italian leather strap.",
+    "category": "accessories",
+    "price": 129.99,
+    "discountPercentage": 8.0,
+    "rating": 4.6,
+    "stock": 35,
+    "brand": "Chronos",
+    "thumbnail": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3",
+    "images": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=800&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Vanguard Wireless Headphones",
+    "description": "Industry-leading active noise canceling wireless headphones. Enjoy 40 hours of playtime and exceptional acoustic clarity.",
+    "category": "electronics",
+    "price": 299.99,
+    "discountPercentage": 15.0,
+    "rating": 4.9,
+    "stock": 22,
+    "brand": "Vanguard Sound",
+    "thumbnail": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3",
+    "images": [
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Ergonomic Office Chair",
+    "description": "High-back mesh design with adjustable lumbar support, 3D armrests, and synchro-tilt mechanism to maintain perfect posture all day.",
+    "category": "furniture",
+    "price": 189.50,
+    "discountPercentage": 10.0,
+    "rating": 4.5,
+    "stock": 18,
+    "brand": "Soma Comfort",
+    "thumbnail": "https://images.unsplash.com/photo-1505797149-43b0069ec26b?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3",
+    "images": [
+      "https://images.unsplash.com/photo-1505797149-43b0069ec26b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1580481072645-022f9a6dbf27?w=800&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Double-Wall Insulated Bottle",
+    "description": "Stainless steel flask that keeps beverages hot for 12 hours or ice-cold for 24 hours. Leak-proof cap with convenient carry loop.",
+    "category": "home-living",
+    "price": 24.99,
+    "discountPercentage": 5.0,
+    "rating": 4.7,
+    "stock": 120,
+    "brand": "HydroPeak",
+    "thumbnail": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3",
+    "images": [
+      "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1523362628745-0c100150b504?w=800&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Modernist Ceramic Vase",
+    "description": "Handcrafted textured stoneware ceramic vase. A minimalist design that adds organic warmth to any contemporary living space.",
+    "category": "home-living",
+    "price": 45.00,
+    "discountPercentage": 0.0,
+    "rating": 4.3,
+    "stock": 30,
+    "brand": "Studio Terra",
+    "thumbnail": "https://images.unsplash.com/photo-1578500494198-246f612d3b3d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3",
+    "images": [
+      "https://images.unsplash.com/photo-1578500494198-246f612d3b3d?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1612196808214-b8e1d6145a8c?w=800&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Polaris Running Shoes",
+    "description": "Engineered with responsive cloud cushioning and breathable engineered mesh to deliver supreme energy return and comfort.",
+    "category": "apparel",
+    "price": 115.00,
+    "discountPercentage": 20.0,
+    "rating": 4.4,
+    "stock": 45,
+    "brand": "Polaris Sport",
+    "thumbnail": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3",
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Leather Travel Duffel Bag",
+    "description": "Spacious weekend duffel bag made of water-resistant canvas and pull-up vintage leather accents. Fits overhead airline compartments.",
+    "category": "accessories",
+    "price": 149.00,
+    "discountPercentage": 10.0,
+    "rating": 4.7,
+    "stock": 12,
+    "brand": "Nomad Craft",
+    "thumbnail": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3",
+    "images": [
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1547949003-9792a18a2601?w=800&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "ReduxMart Pro Smartphone",
+    "description": "Next-generation smartphone with a 6.7-inch Super Retina display, triple-lens camera array with night vision, and ultra-fast A17 processor.",
+    "category": "smartphones",
+    "price": 999.00,
+    "discountPercentage": 10.0,
+    "rating": 4.8,
+    "stock": 25,
+    "brand": "ReduxMart Tech",
+    "thumbnail": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3",
+    "images": [
+      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=800&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Aura Lite Smartphone",
+    "description": "Slim, high-performance smartphone featuring a smooth 120Hz display, all-day battery life, and high-resolution dual-lens camera.",
+    "category": "smartphones",
+    "price": 649.00,
+    "discountPercentage": 15.0,
+    "rating": 4.6,
+    "stock": 40,
+    "brand": "Aura",
+    "thumbnail": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3",
+    "images": [
+      "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "iPhone 15 Pro Max",
+    "description": "Forged in titanium, featuring the groundbreaking A17 Pro chip, a customizable Action button, and the most powerful iPhone camera system ever.",
+    "category": "smartphones",
+    "price": 1199.00,
+    "discountPercentage": 5.0,
+    "rating": 4.9,
+    "stock": 18,
+    "brand": "Apple",
+    "thumbnail": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=500&auto=format&fit=crop&q=60",
+    "images": [
+      "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?w=800&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "iPhone 15 Plus",
+    "description": "Features Dynamic Island, a 48MP Main camera, and USB-C, all in a durable color-infused glass and aluminum design.",
+    "category": "smartphones",
+    "price": 899.00,
+    "discountPercentage": 6.5,
+    "rating": 4.7,
+    "stock": 25,
+    "brand": "Apple",
+    "thumbnail": "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?w=500&auto=format&fit=crop&q=60",
+    "images": [
+      "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?w=800&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "iPhone 14 Pro",
+    "description": "A magical new way to interact with iPhone, featuring dynamic widgets, an Always-On display, and a 48MP camera for mind-blowing detail.",
+    "category": "smartphones",
+    "price": 999.00,
+    "discountPercentage": 12.0,
+    "rating": 4.8,
+    "stock": 10,
+    "brand": "Apple",
+    "thumbnail": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=500&auto=format&fit=crop&q=60",
+    "images": [
+      "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=800&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "iPhone 13 Mini",
+    "description": "The ultimate pocket-sized flagship. Features a bright Super Retina XDR display, advanced dual-camera system, and lightning-fast A15 Bionic chip.",
+    "category": "smartphones",
+    "price": 599.00,
+    "discountPercentage": 10.0,
+    "rating": 4.5,
+    "stock": 14,
+    "brand": "Apple",
+    "thumbnail": "https://images.unsplash.com/photo-1616348436168-de43ad0db179?w=500&auto=format&fit=crop&q=60",
+    "images": [
+      "https://images.unsplash.com/photo-1616348436168-de43ad0db179?w=800&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "iPhone SE (2022)",
+    "description": "The most affordable iPhone, packing the lightning-fast A15 Bionic chip, advanced camera capabilities, and classic home button design.",
+    "category": "smartphones",
+    "price": 429.00,
+    "discountPercentage": 5.0,
+    "rating": 4.4,
+    "stock": 30,
+    "brand": "Apple",
+    "thumbnail": "https://images.unsplash.com/photo-1523206489230-c012c64b2b48?w=500&auto=format&fit=crop&q=60",
+    "images": [
+      "https://images.unsplash.com/photo-1523206489230-c012c64b2b48?w=800&auto=format&fit=crop&q=80"
+    ]
+  }
+]

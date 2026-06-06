@@ -1,0 +1,24 @@
+{
+  "name": "Jane Doe",
+  "email": "jane@example.com",
+  "phone": "+1 (555) 234-5678",
+  "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=300&auto=format&fit=crop&q=85",
+  "memberSince": "2025-08-12T10:00:00Z",
+  "personalInfo": {
+    "gender": "Female",
+    "birthday": "1995-10-24T00:00:00Z",
+    "occupation": "Creative Director"
+  },
+  "address": {
+    "street": "148 Fashion Blvd, Suite 200",
+    "city": "New York",
+    "state": "NY",
+    "zipCode": "10012",
+    "country": "United States"
+  },
+  "stats": {
+    "totalOrders": 15,
+    "wishlistItems": 5,
+    "cartItems": 2
+  }
+}

@@ -1,0 +1,13 @@
+[
+  { "slug": "beauty", "name": "Beauty" },
+  { "slug": "fragrances", "name": "Fragrances" },
+  { "slug": "furniture", "name": "Furniture" },
+  { "slug": "groceries", "name": "Groceries" },
+  { "slug": "home-decoration", "name": "Home Decoration" },
+  { "slug": "laptops", "name": "Laptops" },
+  { "slug": "smartphones", "name": "Smartphones" },
+  { "slug": "apparel", "name": "Apparel" },
+  { "slug": "accessories", "name": "Accessories" },
+  { "slug": "electronics", "name": "Electronics" },
+  { "slug": "home-living", "name": "Home & Living" }
+]

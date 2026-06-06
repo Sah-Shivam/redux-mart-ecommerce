@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "rating": 5,
+    "comment": "Exceptional quality. Far exceeded my expectations. Delivery was fast too!",
+    "reviewerName": "Sophia Martinez",
+    "reviewerEmail": "sophia.m@example.com",
+    "date": "2026-05-15T10:30:00Z"
+  },
+  {
+    "id": 2,
+    "rating": 4,
+    "comment": "Very happy with the build quality, but the shipping was delayed by a couple of days.",
+    "reviewerName": "Liam Davies",
+    "reviewerEmail": "liam.d@example.com",
+    "date": "2026-05-20T14:45:00Z"
+  },
+  {
+    "id": 3,
+    "rating": 5,
+    "comment": "Exactly as described. Beautiful design and fits perfectly. Will buy again!",
+    "reviewerName": "Olivia Thompson",
+    "reviewerEmail": "olivia.t@example.com",
+    "date": "2026-05-28T09:15:00Z"
+  },
+  {
+    "id": 4,
+    "rating": 3,
+    "comment": "Good product but a bit overpriced compared to alternatives. Works fine though.",
+    "reviewerName": "Ethan Harris",
+    "reviewerEmail": "ethan.h@example.com",
+    "date": "2026-06-01T16:20:00Z"
+  }
+]
